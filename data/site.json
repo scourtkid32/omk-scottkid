@@ -12,14 +12,6 @@
       {
         "label": "Listen on All Platforms ",
         "url": "https://link.highvibesdistro.com/listen/baamoa-05c48978"
-      },
-      {
-        "label": "Spotify ",
-        "url": "https://open.spotify.com/artist/0KvDXlWrGzrrkXiy0YRpon?si=xqhZU_MaRROmZAwJD83jww&utm_source=copy-link"
-      },
-      {
-        "label": "Boomplay",
-        "url": "https://www.boomplay.com/share/artist/EQI4PNZ_qeSkUycoAI9EwQkw?srModel=COPYLINK&share_content=artist&share_channel=copylink&share_platform=ios&srList=IOS"
       }
     ]
   },
@@ -47,6 +39,14 @@
     {
       "label": "YouTube ",
       "url": "https://youtube.com/@omkscottkid?si=3c7VauQErFeFngjC"
+    },
+    {
+      "label": "Spotify ",
+      "url": "https://open.spotify.com/artist/0KvDXlWrGzrrkXiy0YRpon?si=xqhZU_MaRROmZAwJD83jww&utm_source=copy-link"
+    },
+    {
+      "label": "Boomplay ",
+      "url": "https://www.boomplay.com/share/artist/EQI4PNZ_qeSkUycoAI9EwQkw?srModel=COPYLINK&share_content=artist&share_channel=copylink&share_platform=ios&srList=IOS"
     }
   ],
   "photos": [
