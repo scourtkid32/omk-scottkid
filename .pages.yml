@@ -1,0 +1,100 @@
+media:
+  input: uploads
+  output: /omk-scottkid/uploads
+
+content:
+  - name: site
+    label: Website content
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: tagline
+        label: Short line under your name
+        type: string
+      - name: bio
+        label: About you
+        type: text
+      - name: contactEmail
+        label: Booking and contact email
+        type: string
+      - name: announcement
+        label: Optional announcement shown at the top
+        type: string
+      - name: release
+        label: Featured song
+        type: object
+        fields:
+          - name: eyebrow
+            label: Small heading
+            type: string
+          - name: title
+            label: Song title or release date
+            type: string
+          - name: description
+            label: Song description
+            type: text
+          - name: cover
+            label: Cover photo (optional)
+            type: image
+          - name: links
+            label: Music links
+            type: object
+            list: true
+            fields:
+              - name: label
+                label: Service name
+                type: string
+              - name: url
+                label: Link
+                type: string
+      - name: socials
+        label: Social links
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Platform name
+            type: string
+          - name: url
+            label: Link
+            type: string
+      - name: shows
+        label: Show dates
+        type: object
+        list: true
+        fields:
+          - name: date
+            label: Date
+            type: string
+          - name: venue
+            label: Venue
+            type: string
+          - name: location
+            label: City or location
+            type: string
+          - name: ticketUrl
+            label: Ticket link (optional)
+            type: string
+      - name: photos
+        label: Photos
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Photo
+            type: image
+          - name: caption
+            label: Caption
+            type: string
+      - name: videos
+        label: Video links
+        type: object
+        list: true
+        fields:
+          - name: title
+            label: Video title
+            type: string
+          - name: url
+            label: Video link
+            type: string
