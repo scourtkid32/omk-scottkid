@@ -9,6 +9,21 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
   menuButton.setAttribute('aria-expanded', 'false');
   nav.classList.remove('open');
 }));
+
+// Keep the mobile menu accessible and prevent it staying open after navigation.
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape') {
+    menuButton.setAttribute('aria-expanded', 'false');
+    nav.classList.remove('open');
+    menuButton.focus();
+  }
+});
+document.addEventListener('click', event => {
+  if (nav.classList.contains('open') && !nav.contains(event.target) && !menuButton.contains(event.target)) {
+    menuButton.setAttribute('aria-expanded', 'false');
+    nav.classList.remove('open');
+  }
+});
 document.querySelector('#year').textContent = new Date().getFullYear();
 
 const makeLink = (label, url, className = '') => {
@@ -46,6 +61,12 @@ fetch('data/site.json')
       notice.className = 'site-announcement';
       notice.textContent = site.announcement;
       document.body.prepend(notice);
+      const updateAnnouncementOffset = () => {
+        document.documentElement.style.setProperty('--announcement-offset', `${notice.getBoundingClientRect().height}px`);
+      };
+      updateAnnouncementOffset();
+      if ('ResizeObserver' in window) new ResizeObserver(updateAnnouncementOffset).observe(notice);
+      window.addEventListener('resize', updateAnnouncementOffset, { passive: true });
     }
 
     const catalog = site.release?.links?.[0];
